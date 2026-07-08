@@ -9,6 +9,6 @@
 
  - GameDev: Unreal Engine 5
 ### 🚧 I'm currently working on...
- - The Lure: A single-player story-driven game in which the protagonist falls into the trap of an unknown "signal"
+ - The Lure: A single-player story-driven game in which the protagonist is ensnared by the unknown "Signal".
 
 ### Feedback: https://www.linkedin.com/in/denis-honcherenko/
